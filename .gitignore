@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 크롤링 결과물 (저장소에 포함하지 않음)
+images/
+namuwiki_python.txt
+
+# Jupyter
+.ipynb_checkpoints/
